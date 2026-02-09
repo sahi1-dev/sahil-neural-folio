@@ -1,74 +1,43 @@
-# 🚀 My Portfolio Website
+# 🧠 Sahil Neural Folio 
 
-Welcome to the repository for my personal portfolio website! This is where I showcase my skills, projects, and a bit of my personality through jaw-dropping 3D animations, slick interactions, and fluid motion. If you're into creative web design, you're in the right place.
+<div align="center">
+  <img src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js" />
+  <img src="https://img.shields.io/badge/Framer_Motion-Animated-blueviolet?style=for-the-badge&logo=framer" />
+  <img src="https://img.shields.io/badge/TypeScript-Ready-blue?style=for-the-badge&logo=typescript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-Modern-38B2AC?style=for-the-badge&logo=tailwind-css" />
+</div>
 
-![Portfolio Preview](https://github.com/Naresh-Khatri/Portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
+---
 
-## 🔥 Features
+### 🚀 Overview
+Welcome to **Sahil Neural Folio**. This is a high-end cinematic portfolio engineered to showcase the intersection of **Advanced Web Development** and **AI/ML Research**. 
 
-- **3D Animations**: Custom-made interactive keyboard using Spline with skills as keycaps that reveal titles and descriptions on hover.
-- **Slick Interactions**: Powered by GSAP and Framer Motion for smooth animations on scroll, hover, and element reveal.
-- **Space Theme**: Particles on a dark background to simulate a cosmic environment, making the experience out of this world.
-- **Responsive Design**: Fully responsive across all devices to ensure the best user experience.
-- **Innovative Web Design**: Combining creativity with functionality to push the boundaries of modern web design.
+Built with a focus on **Kinetic Typography** and **Neural-inspired UI**, this project documents my journey through MCA (AI & ML) and beyond.
 
-## 🛠️ Tech Stack
+### ✨ Key Features
+* **Cinematic Education Timeline:** A high-impact, animated journey of my academic evolution.
+* **Neural-Style UI:** Clean, dark-themed interface with glassmorphic components.
+* **Zero-Image Optimization:** High performance achieved through pure CSS, SVG icons, and Framer Motion—eliminating LCP issues.
+* **Fully Responsive:** Seamless experience from 4K monitors to mobile screens.
 
-- **Frontend**: Next.js, React, Tailwind CSS, Shadcn, Aceternity UI
-- **Animations**: GSAP, Framer Motion, Spline Runtime
-- **Misc**: Resend, Socketio, Zod
+---
 
-## 🚀 Getting Started
+### 🛠️ Tech Stack
+- **Frontend:** [Next.js 14](https://nextjs.org/) (App Router)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Type-Safety:** TypeScript
 
-### Prerequisites
+---
 
-- Node.js (v14+)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-
-    ```bash
-    git clone https://github.com/Naresh-Khatri/Portfolio.git
-    ```
-
-2. Navigate to the project directory:
-
-    ```bash
-    cd Portfolio
-    ```
-
-3. Install dependencies:
-
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
-
-4. Run the development server:
-
-    ```bash
-    npm run dev
-    # or
-    yarn dev
-    ```
-
-5. Open [http://localhost:3000](http://localhost:3000) in your browser to see the magic!
-
-## 🚀 Deployment
-
-This site is deployed on Vercel. For your own deployment, follow these steps:
-
-1. Push your code to a GitHub repository.
-2. Connect your repository to Vercel.
-3. Vercel will handle the deployment process.
-
-## 🤝 Contributing
-
-If you'd like to contribute or suggest improvements, feel free to open an issue or submit a pull request. All contributions are welcome!
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+### 📂 Project Structure
+```text
+src/
+├── components/
+│   ├── sections/
+│   │   └── Education.tsx  <-- Neural Timeline Logic
+│   └── ui/                <-- Reusable Glassmorphic Components
+├── app/
+│   └── layout.tsx         <-- Global Config
+└── constants/             <-- Academic Data
